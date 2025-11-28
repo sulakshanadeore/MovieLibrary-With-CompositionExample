@@ -13,11 +13,15 @@ namespace MovieApp
         static void Main(string[] args)
         {
             Movie movie = new Movie("Dashavatar",3);
-            Customer cust = new Customer("JAck");
+            //ICustomer cust = new VIPCustomer("JAck");
+            ICustomer cust = new RegularCustomer("JAck");
             Payment payment = new Gpay();
             payment.Amount = 1000;
-            Booking booking=new Booking(movie,cust, payment);
-            booking.ConfirmBooking();
+            MovieBooking booking = new MovieBooking(movie, cust, payment);
+            booking.ConfirmMovieBooking();
+
+            //Booking booking=new Booking(movie,cust, payment);
+            //booking.ConfirmBooking();
 
         }
     }

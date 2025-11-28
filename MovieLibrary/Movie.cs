@@ -48,6 +48,8 @@ namespace MovieLibrary
     public class Booking
     {
         //Booking composed-----Movie,Customer,Payment
+
+        
         public Movie MovieDetails { get; set; }
         public Customer CustomerDetails { get; set; }
 
@@ -56,9 +58,10 @@ namespace MovieLibrary
 
         public Booking(Movie m,Customer c,Payment p)
         {
-                MovieDetails = m;
+            MovieDetails = m;
             CustomerDetails = c;    
             GetPayment = p;
+
         }
 
         public void ConfirmBooking()
